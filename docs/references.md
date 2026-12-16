@@ -1,0 +1,3 @@
+# Edition and source notes
+
+This guide follows the Morgan Kaufmann 2003 edition of *Constraint Processing*. Rina Dechter's [book page](https://ics.uci.edu/~dechter/books/about.html) confirms publisher, ISBN 1-55860-890-7 and chapter sequence. The [publisher ebook contents](https://www.oreilly.com/library/view/constraint-processing/9781558608900/xhtml/9780080502953_toc.htm) provides the section numbering. This guide follows its 109 numbered entries, not hypothetical subsections inferred from the prose. Chapter 14 has no numbered exercises entry in the source. The companion's practice prompts are new.

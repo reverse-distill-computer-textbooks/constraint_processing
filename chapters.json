@@ -1,0 +1,92 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Model decisions before writing the solver",
+    "part": "Introduction"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Representing constraint networks",
+    "part": "I · Basics"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Pruning by propagating constraints",
+    "part": "I · Basics"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Use ordering to control inference",
+    "part": "I · Basics"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Filtering the unfinished search",
+    "part": "I · Basics"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Using failures to guide the return trip",
+    "part": "I · Basics"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Repairing a complete candidate assignment",
+    "part": "I · Basics"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Stronger inference from relations and geometry",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Tree structure as an inference engine",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Spending memory to avoid repeated search",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. When the allowed relations make CSP easy",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Reasoning about time by constraints",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Finding the best feasible assignment",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Elimination for uncertain models",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Constraints inside logic programs",
+    "part": "II · Advanced methods"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and source notes",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter questions",
+    "part": "Guide"
+  }
+]
